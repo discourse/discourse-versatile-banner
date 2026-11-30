@@ -4,4 +4,42 @@
 # To work with us on translations, join this project:
 # https://translate.discourse.org/
 
+---
 sv:
+  close:
+    title: Stäng banderollen
+    label: Stäng
+  toggle:
+    title: Fäll ut eller ihop banderollen
+    collapse_label: Fäll ihop
+    expand_label: Fäll ut
+  theme_metadata:
+    settings:
+      show_for_members: "Visa banderollen för inloggade användare"
+      show_for_anon: "Visa banderollen för utloggade besökare"
+      display_on_mobile: "Visa banderollen på mobila enheter"
+      display_on_desktop: "Visa banderollen på datorer"
+      display_on_homepage: "Visa banderollen på startsidan"
+      url_must_contain: "Ange sökvägar där banderollen ska visas. Lägg till <code>*</code> i slutet av sökvägen som jokertecken"
+      dismissible: "Tillåt användare att stänga banderollen"
+      collapsible: "Tillåt användare att fälla ut och ihop banderollen"
+      default_collapsed_state: "Standardläge när inställningen för att fälla ihop banderollen är aktiverad"
+      cookie_lifespan: 'Livslängden för webbkakan som sparar om banderollen har stängts, fällts ut eller fällts ihop. Om värdet är "none" används inga webbkakor för den här komponenten, och nästa gång användaren laddar om en sida helt tas eventuella tidigare webbkakor för banderollen bort. Värdena avser en enda tidsenhet: "year" motsvarar ett år, "week" en vecka och så vidare.'
+      cookie_name: "När du gör viktiga ändringar i banderollen måste du byta namn på webbkakan så att alla användare ser ändringarna."
+      full_width_banner: "Visa banderollen över hela webbläsarens bredd"
+      swap_default_positioning: "Om en annan banderollskomponent är aktiv kan du byta plats på den och Versatile Banner med den här inställningen"
+      plugin_outlet: "below-site-header placerar banderollen ovanför sidopanelen, medan above-main-container placerar den ovanför innehållet bredvid sidopanelen"
+      banner_background_upload: "Banderollens bakgrundsbild. Komponenten använder den medföljande bilden som standard. Ta bort bilden om du inte vill ha någon bakgrundsbild."
+      banner_background_upload_dark: "Banderollens bakgrundsbild när systemets mörka läge används. Om den här inställningen lämnas tom används den vanliga bakgrundsbilden."
+      banner_background_image: "Valfri adress till en externt lagrad bakgrundsbild. Om den anges ersätter den inställningen för uppladdad bakgrundsbild."
+      banner_background_image_dark: "Valfri adress till en externt lagrad bakgrundsbild när systemets mörka läge används. Om den anges ersätter den inställningen för uppladdad bakgrundsbild i mörkt läge."
+      background_color: "Används i stället för en bakgrundsbild"
+      background_color_dark: "Används i stället för en bakgrundsbild när systemets mörka läge används."
+      primary_text_color: "Färg på banderollens huvudtext"
+      primary_text_color_dark: "Färg på banderollens huvudtext när systemets mörka läge används"
+      secondary_text_color: "Färg för ikoner och rubriker samt knapparnas bakgrund."
+      secondary_text_color_dark: "Färg för ikoner och rubriker samt knapparnas bakgrund när systemets mörka läge används."
+      link_text_color: "Färg på länkar i banderollen."
+      link_text_color_dark: "Färg på länkar i banderollen när systemets mörka läge används. <br><br><br><h2>Anpassa banderollens innehåll</h2> Anpassa banderollens innehåll med HTML. Skapa en separat temakomponent om du vill formge det egna innehållet med CSS. Lämna innehållet tomt om du vill utelämna en kolumn. Det finns plats för en fjärde kolumn, men det blir troligen för mycket innehåll. Kontrollera att du är nöjd med utseendet vid olika bredder på webbläsarfönstret."
+      fifth_column_content: '<br><br><h2>Kolumnbredder</h2>Ange en procentsats för att göra kolumnerna bredare eller smalare. Med värdet "auto" fördelas det tillgängliga utrymmet jämnt mellan de andra kolumnerna med värdet "auto".'
+      fifth_column_size: '<br><br><h2>Kolumnikoner</h2>Använd en Font Awesome-ikon eller en bildlänk som ikon överst i kolumnerna. <a href="https://fontawesome.com/v6/search?o=r&m=free" target="_blank">Klicka här</a> för att se listan över tillgängliga ikoner.'
